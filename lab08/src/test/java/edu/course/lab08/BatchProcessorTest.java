@@ -1,6 +1,7 @@
 package edu.course.lab08;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -64,7 +65,7 @@ class BatchProcessorTest {
 
     @Test
     void invalidPart_doesNotBreakOthers() throws InterruptedException {
-        List<int[]> inputs = List.of(
+        List<int[]> inputs = Arrays.asList(
                 new int[]{1, 2, 3},
                 new int[]{}, // ошибка
                 null, // ошибка
